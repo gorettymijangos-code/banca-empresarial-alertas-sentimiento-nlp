@@ -1,4 +1,4 @@
-# Alertas Tempranas con NLP para Banca de Empresas (BBVA)
+# Alertas Tempranas con NLP para Banca de Empresas
 
 ## Descripción del proyecto
 Prototipo de Procesamiento de Lenguaje Natural (NLP) diseñado para clasificar automáticamente el sentimiento (positivo, neutral o negativo) en noticias financieras corporativas. El objetivo es apoyar al staff de Banca de Empresas en la detección temprana de riesgos crediticios y reputacionales evaluando tres modelos preentrenados de Hugging Face: `ProsusAI/finbert`, `ahmedrachid/FinancialBERT-Sentiment-Analysis` y `mrm8488/distilroberta-finetuned-financial-news-sentiment-analysis`.
