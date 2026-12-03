@@ -1,0 +1,4 @@
+Modelo,Accuracy,Precision,Recall,F1-Score,Tiempo Lote (s),Latencia/Noticia (ms)
+FinBERT (ProsusAI),0.9033,0.9158,0.9033,0.9042,2.34,7.81
+FinancialBERT (AhmedRachid),0.9533,0.9555,0.9533,0.9538,1.31,4.37
+DistilRoBERTa-Financial,0.87,0.8711,0.87,0.8699,0.71,2.38
